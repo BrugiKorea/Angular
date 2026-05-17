@@ -1,60 +1,10 @@
-# Projekt
+# Angular 
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.1.
+Repozytorium zawiera komplet zadań laboratoryjnych realizowanych w ramach nauki frameworku Angular z wykorzystaniem komponentów typu standalone. Projekty przedstawiają proces rozwoju aplikacji od podstawowych struktur, przez architekturę SPA z routingiem, aż po integrację z backendem i nowoczesnymi bibliotekami UI.
 
-## Development server
+## Struktura projektów (Branche)
 
-To start a local development server, run:
-
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-"# Angular" 
+* **Branch A (Podstawy Angulara):** Pierwsze kroki z Angular CLI. Implementacja komponentów `Random` i `List`, obsługa zdarzeń, dwukierunkowe bindowanie danych oraz wstrzykiwanie podstawowego serwisu logicznego.
+* **Branch C (Routing i LocalStorage):** Stworzenie aplikacji do zarządzania danymi osobowymi. Implementacja systemu routingu (`<router-outlet>`, `ActivatedRoute`) oraz serwisu CRUD operującego na pamięci `LocalStorage` przeglądarki w formacie JSON.
+* **Branch D (Fullstack - Angular + Spring Boot):** Rozbudowa aplikacji o komunikację asynchroniczną. Zastąpienie LocalStorage zapytaniami HTTP za pomocą `HttpClient` i połączenie warstwy frontowej z zewnętrznym REST API w Spring Boot.
+* **Branch E (Angular Material):** Implementacja biblioteki `@angular/material`. Refaktoryzacja interfejsu użytkownika przy użyciu gotowych komponentów UI (m.in. przyciski, pola edycyjne) wraz z modyfikacją ich domyślnych stylów CSS.
