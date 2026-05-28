@@ -1,10 +1,10 @@
 # Angular 
 
-Repozytorium zawiera komplet zadań laboratoryjnych realizowanych w ramach nauki frameworku Angular z wykorzystaniem komponentów typu standalone. Projekty przedstawiają proces rozwoju aplikacji od podstawowych struktur, przez architekturę SPA z routingiem, aż po integrację z backendem i nowoczesnymi bibliotekami UI.
+This repository contains a complete set of laboratory tasks carried out as part of learning the Angular framework using standalone components. The projects showcase the application development process from basic structures, through SPA architecture with routing, to integration with a backend and modern UI libraries.
 
-## Struktura projektów (Branche)
+## Project Structure (Branches)
 
-* **Branch A (Podstawy Angulara):** Pierwsze kroki z Angular CLI. Implementacja komponentów `Random` i `List`, obsługa zdarzeń, dwukierunkowe bindowanie danych oraz wstrzykiwanie podstawowego serwisu logicznego.
-* **Branch C (Routing i LocalStorage):** Stworzenie aplikacji do zarządzania danymi osobowymi. Implementacja systemu routingu (`<router-outlet>`, `ActivatedRoute`) oraz serwisu CRUD operującego na pamięci `LocalStorage` przeglądarki w formacie JSON.
-* **Branch D (Fullstack - Angular + Spring Boot):** Rozbudowa aplikacji o komunikację asynchroniczną. Zastąpienie LocalStorage zapytaniami HTTP za pomocą `HttpClient` i połączenie warstwy frontowej z zewnętrznym REST API w Spring Boot.
-* **Branch E (Angular Material):** Implementacja biblioteki `@angular/material`. Refaktoryzacja interfejsu użytkownika przy użyciu gotowych komponentów UI (m.in. przyciski, pola edycyjne) wraz z modyfikacją ich domyślnych stylów CSS.
+* **Branch A (Angular Basics):** First steps with Angular CLI. Implementation of `Random` and `List` components, event handling, two-way data binding, and injection of a basic logic service.
+* **Branch C (Routing and LocalStorage):** Creation of an application for managing personal data. Implementation of a routing system (`<router-outlet>`, `ActivatedRoute`) and a CRUD service operating on the browser's `LocalStorage` in JSON format.
+* **Branch D (Fullstack - Angular + Spring Boot):** Expanding the application with asynchronous communication. Replacing LocalStorage with HTTP requests using `HttpClient` and connecting the frontend layer with an external REST API in Spring Boot.
+* **Branch E (Angular Material):** Implementation of the `@angular/material` library. Refactoring the user interface using ready-made UI components (e.g., buttons, input fields) along with modifying their default CSS styles.
